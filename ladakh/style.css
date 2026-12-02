@@ -81,14 +81,24 @@ h3 { font-size: clamp(1.75rem, 2.7vw, 2.7rem); letter-spacing: -.047em; }
 .button-ivory:hover { color: var(--paper); background: var(--night); border-color: var(--paper); }
 .button-rust { background: var(--rust); color: #fff9ef; }
 .button-rust:hover { background: #56251d; }
-.trip-strip { display: grid; grid-template-columns: .9fr 1.12fr 1fr; border-bottom: 1px solid var(--line); padding-block: 1rem; font-size: .94rem; }
+.trip-strip { display: grid; grid-template-columns: .9fr 1.12fr 1fr; border-block: 1px solid var(--line); margin-bottom: clamp(3.2rem, 6.6vw, 6.2rem); padding-block: 1rem; font-size: .94rem; }
 .trip-strip span + span { padding-left: 1.25rem; border-left: 1px solid var(--line); }
 
-.intro { display: grid; grid-template-columns: 1fr 1fr; column-gap: clamp(2rem, 7vw, 8rem); align-items: center; padding-block: clamp(4.5rem, 9vw, 9rem); }
-.intro p { max-width: 36rem; margin-top: 1rem; }
-.intro p:first-of-type { margin-top: 1.7rem; }
-.intro .intro-lead { font: clamp(1.45rem, 2.45vw, 2.15rem)/1.16 var(--serif); letter-spacing: -.025em; }
+.intro {
+  display: grid;
+  grid-template-areas: "copy photo" "actions actions";
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: clamp(1.35rem, 3.8vw, 3rem) clamp(2rem, 7vw, 8rem);
+  align-items: center;
+  padding-block: clamp(3.5rem, 7vw, 7rem) clamp(2.4rem, 5vw, 4.5rem);
+}
+.intro-copy { grid-area: copy; }
+.intro-copy p { max-width: 36rem; margin-top: 1rem; }
+.intro-copy p:first-of-type { margin-top: 1.7rem; }
+.intro-lead { font: clamp(1.45rem, 2.45vw, 2.15rem)/1.16 var(--serif); letter-spacing: -.025em; }
+.intro-actions { grid-area: actions; }
 .text-link { display: inline-block; color: var(--rust); text-underline-offset: .4em; margin-top: 1.5rem; }
+.intro-photo { grid-area: photo; }
 .intro-photo img { width: 100%; aspect-ratio: 1.19; object-fit: cover; object-position: 49% 50%; }
 figcaption { margin-top: .48rem; font-size: .83rem; color: var(--muted); }
 
@@ -137,7 +147,7 @@ summary {
 summary::-webkit-details-marker { display: none; }
 summary::after { content: "+"; position: absolute; right: .3rem; top: 50%; transform: translateY(-50%); font-size: 1.42rem; }
 details[open] summary::after { content: "−"; }
-.letter { border-bottom: 1px solid var(--line); margin-bottom: clamp(2.4rem, 5vw, 4.5rem); }
+.letter { border-bottom: 1px solid var(--line); scroll-margin-top: 1.15rem; }
 .letter summary { color: var(--rust); font-size: 1.15rem; }
 .letter-copy { max-width: 39rem; padding: .5rem 0 1.7rem; }
 .letter-copy p { padding-bottom: 0; }
@@ -246,7 +256,7 @@ footer { border-top: 1px solid var(--line); }
   .trip-strip { grid-template-columns: 1fr 1.3fr; font-size: .86rem; gap: .35rem .65rem; }
   .trip-strip span + span { padding-left: .7rem; }
   .trip-strip span:last-child { border-left: 0; grid-column: 1/-1; padding-left: 0; }
-  .intro { grid-template-columns: 1fr; row-gap: 1.65rem; }
+  .intro { grid-template-areas: "copy" "actions" "photo"; grid-template-columns: minmax(0, 1fr); row-gap: 1.65rem; }
   .intro-photo img { aspect-ratio: 1.22; }
   .moments h2 { margin-bottom: 1.4rem; }
   .moments-grid { grid-template-columns: 1fr; gap: 1.85rem; }
