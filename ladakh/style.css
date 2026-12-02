@@ -206,10 +206,13 @@ details[open] summary::after { content: "−"; }
 .booking-invitation h3 { font-size: clamp(2.1rem, 4vw, 3.5rem); }
 .booking-invitation > p { margin-top: .75rem; }
 .invitation-signature { color: var(--rust); }
-.booking-action { display: flex; align-items: center; flex-wrap: wrap; gap: .7rem 1.1rem; margin-top: 1.7rem; }
+.host-contacts { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.2rem 1.6rem; max-width: 36rem; margin-top: 1.7rem; }
+.host-contacts h4 { margin: 0; font: 1.075rem/1.4 var(--sans); }
+.booking-action { display: flex; flex-wrap: wrap; gap: .55rem; margin-top: .55rem; }
+.booking-action .button { padding-inline: 1.2rem; }
 .button-outline { color: var(--rust); border-color: var(--rust); }
 .button-outline:hover { background: var(--paper); }
-.booking-action p { flex-basis: 100%; color: var(--muted); font-size: .94rem; }
+.booking-note { color: var(--muted); font-size: .94rem; }
 
 .faq { display: grid; grid-template-columns: .9fr 1.3fr; gap: 1.5rem 4rem; padding-block: clamp(3.7rem, 7.5vw, 7rem); }
 .faq h2 { font-size: clamp(2.5rem, 4.45vw, 4.9rem); }
@@ -279,8 +282,7 @@ footer { border-top: 1px solid var(--line); }
   .cost-details { grid-template-columns: 1fr; margin-top: 1.9rem; }
   .practice-layout, .stay-details { grid-template-columns: 1fr; }
   .stay-details { gap: 1rem; }
-  .booking-action { align-items: stretch; }
-  .booking-action p { margin-top: .15rem; }
+  .host-contacts { grid-template-columns: 1fr; }
   .footer-inner { flex-wrap: wrap; padding-block: 1rem; }
 }
 @media (max-width: 370px) {
