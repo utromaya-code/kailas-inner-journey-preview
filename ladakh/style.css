@@ -137,6 +137,13 @@ summary {
 summary::-webkit-details-marker { display: none; }
 summary::after { content: "+"; position: absolute; right: .3rem; top: 50%; transform: translateY(-50%); font-size: 1.42rem; }
 details[open] summary::after { content: "−"; }
+.letter { border-bottom: 1px solid var(--line); margin-bottom: clamp(2.4rem, 5vw, 4.5rem); }
+.letter summary { color: var(--rust); font-size: 1.15rem; }
+.letter-copy { max-width: 39rem; padding: .5rem 0 1.7rem; }
+.letter-copy p { padding-bottom: 0; }
+.letter-copy p + p { margin-top: 1em; }
+.letter-copy h2 { margin: 1.75rem 0 .75rem; font-size: clamp(2rem, 4vw, 3rem); }
+.letter-signature { color: var(--rust); }
 .days { --line: #69727b; }
 .days summary { display: grid; grid-template-columns: 6.9rem 1fr; align-items: center; gap: 1rem; }
 .days summary > span, .day-title { font: clamp(1.25rem, 2.15vw, 2.03rem)/1.12 var(--serif); letter-spacing: -.03em; }
