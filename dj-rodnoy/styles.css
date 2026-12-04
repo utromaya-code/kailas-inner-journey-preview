@@ -269,6 +269,11 @@ p { max-width: 65ch; }
   .gallery-section .section-head { align-items: center; flex-wrap: nowrap; }
   .gallery-section h2 { font-size: clamp(1.65rem, 7vw, 2.45rem); }
   .gallery-section .icon-button { width: 39px; height: 39px; }
+  .facts { grid-template-columns: 1fr; }
+  .facts > div, .facts > div + div { display: grid; grid-template-columns: 90px 1fr; gap: 12px; align-items: baseline; padding: 11px 0; border-left: 0; }
+  .facts > div + div { border-top: 1px solid #b5a797; }
+  .facts dt { margin-bottom: 0; }
+  .facts dd { overflow-wrap: anywhere; }
   .footer-end { align-items: flex-start; flex-direction: column; }
 }
 @media (prefers-reduced-motion: reduce) {
