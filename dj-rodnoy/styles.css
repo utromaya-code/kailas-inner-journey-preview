@@ -152,7 +152,8 @@ p { max-width: 65ch; }
 .phone:hover { background: #ffeacf; }
 .phone-speaker { position: absolute; top: 7px; width: 38%; height: 4px; border-radius: 8px; background: #3a342d; }
 .songbook-title { font-size: clamp(1.32rem, 3vw, 2.45rem); line-height: .98; font-weight: 780; letter-spacing: -.065em; margin-bottom: 10px; }
-.phone img { width: min(81%, 134px); height: auto; aspect-ratio: 1; image-rendering: pixelated; }
+.phone-song { width: 100%; padding: 3px 1px; border-top: 1px solid #b5a797; font-size: clamp(.58rem, 1.15vw, .78rem); }
+.phone img { margin-top: 8px; width: min(76%, 112px); height: auto; aspect-ratio: 1; image-rendering: pixelated; }
 .songbook-link { text-decoration: underline; text-underline-offset: .17em; font-weight: 620; font-size: clamp(.67rem, 1.2vw, .87rem); margin-top: 8px; }
 
 .dossier-section { color-scheme: light; background: var(--paper); color: var(--ink); }
